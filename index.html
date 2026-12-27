@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<title>SceneForge · 工作台入口</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#111218;color:#f8f8ff;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;display:flex;flex-direction:column}
+header,main,footer{width:min(1120px,89%);margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;padding:26px 0;color:#aaaab9;font-size:14px}
+header{border-bottom:1px solid #2b2d38;margin-top:0}strong,a{display:inline-flex;align-items:center;gap:12px}strong{font-weight:650;color:white;font-size:21px;letter-spacing:-.7px}
+main{display:grid;grid-template-columns:1.1fr 1fr;gap:7%;align-items:center;padding:64px 0}article{max-width:510px}
+h1{font-size:clamp(36px,4.55vw,66px);font-weight:650;letter-spacing:-.035em;line-height:1.22;margin:15px 0 22px}
+p{max-width:425px;color:#bcbcca;margin:0 0 30px;text-wrap:pretty}
+small{color:#b7a4ff;font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.16em}
+a{background:#8060ed;color:white;text-decoration:none;padding:13px 25px;border-radius:10px;font-weight:600;gap:28px}
+a:hover{background:#9076fd}a:focus-visible,summary:focus-visible{outline:3px solid #c8bbff;outline-offset:4px}
+aside{border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 57% 55%,#39306755,transparent 69%)}
+aside svg{display:block;width:100%}details{max-width:440px;font-size:14px;color:#a8a9bd;margin-top:22px}
+summary{cursor:pointer;color:#c3c3d2;width:fit-content}details p{margin:10px 0 0;line-height:1.85}
+code{font-size:13px;color:#d4c9ff}footer{margin-bottom:0;border-top:1px solid #2b2d38;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:46px 0;gap:18px}aside{max-width:340px;margin:auto;width:90%}header,footer{font-size:12px}strong{font-size:18px}p{font-size:15px}footer{gap:15px}}
+</style>
+</head>
+<body>
+<header><strong><svg width="30" height="32" viewBox="0 0 32 34" fill="none" stroke="#ad97ff" stroke-width="2.5" stroke-linejoin="round"><path d="m16 2 13 7.5v15L16 32 3 24.5v-15zM3 9.5l13 7.6 13-7.6M16 17v15M10 13.5l13-7.6"/></svg>SceneForge</strong><span>私有工作台</span></header>
+<main>
+<article>
+<small>SCENE FORGE &nbsp; / &nbsp; STUDIO</small>
+<h1>机器人训练空间</h1>
+<p>通过本机 SSH 隧道进入工作台，查看场景、管理资产并下载已通过验收的训练任务。</p>
+<a href="http://127.0.0.1:18766/" rel="noreferrer noopener">进入工作台 <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+<details><summary>无法打开工作台？</summary><p>请在已授权的电脑上运行项目里的 <code>Connect-SceneForge.ps1</code>，保留连接窗口，然后重试。入口使用本机端口 <code>18766</code>。</p></details>
+</article>
+<aside aria-hidden="true">
+<svg viewBox="0 0 480 416" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern id="mesh" width="44" height="24" patternUnits="userSpaceOnUse"><path d="m0 0 44 24m0-24L0 24" stroke="#9382d5" opacity=".28"/></pattern>
+<linearGradient id="a"><stop stop-color="#dddbfa"/><stop offset="1" stop-color="#9288da"/></linearGradient>
+<linearGradient id="b" x2=".2" y2="1"><stop stop-color="#bfa4ff"/><stop offset="1" stop-color="#6e51d2"/></linearGradient>
+</defs>
+<path d="m240 386 220-120V126L240 6 20 126v140z" fill="#8274ce" fill-opacity=".038" stroke="#9c8de4" stroke-opacity=".45" stroke-dasharray="6 6"/>
+<path d="m240 146 220 120-220 120L20 266z" fill="url(#mesh)" stroke="#9181d2" stroke-opacity=".65"/>
+<path d="M240 6v140m0 240V246L20 126m220 120 220-120" stroke="#a795f6" opacity=".32" stroke-dasharray="5 6"/>
+<path d="m310 285 53-29 53 29v12l-53 29-53-29z" fill="#493683"/>
+<path d="m310 285 53-29 53 29-53 29z" fill="#7660bf"/>
+<path d="m90 243 67-36 67 36v18l-67 36-67-36z" fill="#494562"/>
+<path d="m90 243 67-36 67 36-67 36z" fill="url(#a)"/>
+<path d="M121 207h72v29a36 17 0 0 1-72 0z" fill="url(#a)"/>
+<ellipse cx="157" cy="207" rx="36" ry="17" fill="#66608c"/>
+<path d="m157 202 57-114 108 54v27" stroke="#453e72" stroke-width="49" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m157 194 57-113 108 55v24" stroke="url(#a)" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#30284d" stroke="#b9acf8" stroke-width="5"><circle cx="213" cy="86" r="24"/><circle cx="157" cy="189" r="23"/><circle cx="322" cy="138" r="18"/></g>
+<g fill="#ab92ff"><circle cx="213" cy="86" r="9"/><circle cx="157" cy="189" r="8"/><circle cx="322" cy="138" r="6"/></g>
+<path d="M301 172h42" stroke="#d9d5ff" stroke-width="14" stroke-linecap="round"/>
+<path d="M301 176l-11 17v22l9 5m44-44 11 17v22l-9 5" stroke="#9286cd" stroke-width="8" stroke-linejoin="round"/>
+<path d="m300 203 22 12v27l-22-12z" fill="url(#b)"/><path d="m322 215 22-12v27l-22 12z" fill="#674cc6"/><path d="m300 203 22-12 22 12-22 12z" fill="#ccbbff"/>
+<path d="M322 250v11l41 22" stroke="#d3c6ff" stroke-width="2" stroke-dasharray="3 5"/>
+</svg></aside>
+</main>
+<footer><span>SceneForge Studio</span><span>仅提供入口 · 数据保存在私有服务器</span></footer>
+</body>
+</html>
